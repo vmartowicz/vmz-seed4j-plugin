@@ -19,8 +19,12 @@ else
   echo "[seed4j] seed4j-cli skill not installed in this project: suggest 'seed4j skill install' before using Seed4J."
 fi
 
-if [ -f .agents/context.md ]; then
-  echo "[seed4j] ai-context applied: read .agents/context.md before writing business code."
+if [ -f .seed4j/modules/history.json ] && grep -q '"module": *"ai-context"' .seed4j/modules/history.json; then
+  echo "[seed4j] ai-context applied: read AGENTS.md before writing business code."
+fi
+
+if [ -d src/test ] && [ -n "$(find src/test -name 'HexagonalArchTest.java' -print -quit 2>/dev/null)" ]; then
+  echo "[seed4j] HexagonalArchTest found: hexagonal architecture is enforced, use the hexagonal-feature skill for business code."
 fi
 
 exit 0
