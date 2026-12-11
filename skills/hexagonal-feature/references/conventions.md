@@ -12,14 +12,23 @@ hand-write what a Seed4J module provides: apply the module with the `seed4j-cli`
 <base>.<context>/
   package-info.java                  @<base>.BusinessContext
   domain/                            business code, no framework
-    <aggregate>/                     one sub-package per aggregate when the context has several
+    error/                           the context's three abstract exception bases
+    <aggregate>/                     one sub-package per aggregate when the context has several:
+                                     aggregate, creation input, results, repository port, domain services
+      valueobject/                   value objects, the aggregate's identity included
+      exception/                     the aggregate's domain exceptions
   application/                       <Aggregates>ApplicationService, orchestration only
   infrastructure/
-    primary/                         REST resources, Rest* records, scheduled jobs, error handler
+    primary/                         the context's error handler, at the root
+      <aggregate>/                   its REST resource, Rest* records and scheduled jobs, all package-private
     secondary/<aggregate>/           repositories and other port implementations
 <base>.shared.<kernel>/     shared kernels, package-info annotated @<base>.SharedKernel
 <base>.wire.<topic>/        technical wiring (Clock, scheduling…), package-info annotated @<base>.BusinessContext
 ```
+
+Each new package gets a `package-info.java` annotated `@org.jspecify.annotations.NullMarked`. Tests mirror the main
+packages; fixtures and in-memory fakes stay at the aggregate's root, and a test helper shared by several aggregates
+stays at the root of its layer.
 
 Allowed dependencies (enforced by `HexagonalArchTest` when the `java-archunit` module is applied):
 
@@ -76,7 +85,7 @@ Money is a record wrapping a `BigDecimal` with a fixed scale and `RoundingMode.H
 
 **Time**: never call `now()` in the domain. Pass the current date or time as a parameter; application services get it from an injected `java.time.Clock`. If there is no `Clock` bean, declare one in `<base>.wire.clock.infrastructure.primary`.
 
-**Errors**: give each context three abstract exception bases in its `domain` package (unknown element, business rule violation, invalid value) and make every domain exception extend one of them.
+**Errors**: give each context three abstract exception bases in its `domain.error` package (unknown element, business rule violation, invalid value) and make every domain exception extend one of them.
 
 ## Application
 
