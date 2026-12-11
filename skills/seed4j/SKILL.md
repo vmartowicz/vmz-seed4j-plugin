@@ -34,6 +34,18 @@ plan:
 - `java-archunit`: hexagonal architecture is this plugin's default. The user can decline it;
 - `ai-context`, if `seed4j list` provides it.
 
+When several visible modules provide the same capability, choose with
+[Stack defaults](references/stack-defaults.md): its precedence rules let the user's request and preferences win.
+
+When creating a project, or when a plan adds modules the user did not name, present the resolved plan and wait for the
+user's explicit validation before applying it, even if the request authorized the change. This plugin rule takes
+precedence over the `seed4j-cli` skill's "a request to implement authorizes execution after a valid plan". Show:
+
+- the modules the user asked for, and the ones you added (dependencies, plugin defaults), each with the reason;
+- every choice between modules providing the same capability: the module chosen, the alternatives, and where the
+  choice comes from (user request, user or project preference, plugin default);
+- the parameters you set yourself (package name, base name, port, ...).
+
 Then continue with the business feature route.
 
 ### Business feature
