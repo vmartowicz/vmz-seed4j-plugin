@@ -48,6 +48,11 @@ precedence over the `seed4j-cli` skill's "a request to implement authorizes exec
 
 Then continue with the business feature route.
 
+### CI/CD pipeline
+
+A request for a pipeline, a quality gate, an image build or a deployment job goes to the `ci-pipeline` skill. It applies the
+Seed4J CI module first, then completes it.
+
 ### Business feature
 
 1. `ai-context` is not in `.seed4j/modules/history.json`: if `seed4j list` provides it, propose applying it through the
