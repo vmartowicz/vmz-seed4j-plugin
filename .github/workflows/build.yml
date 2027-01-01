@@ -1,0 +1,31 @@
+name: build
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Shell scripts
+        run: git ls-files -z '*.sh' | xargs -0 shellcheck
+      - name: Tests
+        run: bash tests/run.sh
+      - name: Plugin manifests
+        run: |
+          npm install --global @anthropic-ai/claude-code
+          claude plugin validate --strict .
+          for plugin in plugins/*/; do
+            [ -d "$plugin" ] || continue
+            claude plugin validate --strict "$plugin"
+          done

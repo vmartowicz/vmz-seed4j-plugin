@@ -40,6 +40,13 @@ claude plugin validate .
 claude --plugin-dir /path/to/vmz-seed4j-plugin
 ```
 
+Checks run by the CI:
+
+```bash
+bash tests/run.sh                                                   # hooks and scripts, needs Node.js
+seed4j list > /tmp/catalog.txt && node scripts/check-catalog.mjs /tmp/catalog.txt   # stack defaults
+```
+
 ## Typical session
 
 1. Start a session: the hook reports the Seed4J state.
