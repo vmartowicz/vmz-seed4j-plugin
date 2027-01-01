@@ -1,0 +1,3 @@
+== Building blocks
+
+// One paragraph per business context: purpose, aggregates, ports. Team only.
