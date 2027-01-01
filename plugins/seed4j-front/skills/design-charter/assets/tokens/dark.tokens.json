@@ -1,0 +1,30 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "$type": "color",
+    "primary": {
+      "$value": "{palette.brand-300}"
+    },
+    "primary-lighter": {
+      "$value": "{palette.white}"
+    },
+    "text": {
+      "$value": "{palette.neutral-100}"
+    },
+    "text-on-primary": {
+      "$value": "{palette.neutral-900}"
+    },
+    "background": {
+      "$value": "{palette.neutral-800}"
+    },
+    "background-page": {
+      "$value": "{palette.neutral-900}"
+    },
+    "border-field": {
+      "$value": "{palette.neutral-300}"
+    },
+    "danger": {
+      "$value": "{palette.red-300}"
+    }
+  }
+}

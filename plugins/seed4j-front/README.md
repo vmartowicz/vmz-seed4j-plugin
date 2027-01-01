@@ -10,5 +10,6 @@ Companion of the `seed4j` plugin for projects with a frontend. It depends on `se
 | Skill | Use |
 | --- | --- |
 | `front-feature` | Implement the frontend of a business feature: domain, ports, components, tests |
+| `design-charter` | Turn a visual identity into versioned tokens, themes and contrast checks |
 
 Examples use Vue, the plugin's default. The layers are the same with another framework.
