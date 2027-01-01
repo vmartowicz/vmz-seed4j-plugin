@@ -1,0 +1,11 @@
+// status: to-confirm
+// audience: team
+== RG-001: Replace with the rule, in business words
+
+*Observed*:: What the legacy code does.
+
+*Wanted*:: What the user confirmed. Empty until then.
+
+*Example*:: A concrete case, with values on each side of the limit.
+
+*Source*:: `path/to/LegacyFile:line`

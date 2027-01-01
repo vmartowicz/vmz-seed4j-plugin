@@ -1,0 +1,11 @@
+{
+  "name": "seed4j-migration",
+  "version": "0.1.0",
+  "description": "Move applications to Spring Boot with Seed4J, slice by slice: legacy code and new projects through the same chain",
+  "author": { "name": "Vincent Martowicz" },
+  "homepage": "https://github.com/vmartowicz/vmz-seed4j-plugin",
+  "repository": "https://github.com/vmartowicz/vmz-seed4j-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["seed4j", "spring-boot", "migration", "legacy", "openrewrite"],
+  "dependencies": ["seed4j"]
+}

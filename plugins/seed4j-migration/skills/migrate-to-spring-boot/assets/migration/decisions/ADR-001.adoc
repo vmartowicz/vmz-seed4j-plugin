@@ -1,0 +1,12 @@
+== ADR-001: Replace with the decision
+
+Status:: proposed
+Date:: YYYY-MM-DD
+
+Context:: The problem and its constraints.
+
+Decision:: What was chosen.
+
+Alternatives:: What was rejected, and why.
+
+Consequences:: What becomes easier, what becomes harder, and how to go back.
