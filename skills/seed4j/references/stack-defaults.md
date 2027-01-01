@@ -63,6 +63,8 @@
 | Framework (`feature:client-core`) | `vue-core` | `angular-core`, `react-core`, `svelte-core`; server-side rendering `spring-boot-thymeleaf` (+ `thymeleaf-template`, `htmx-webjars` or `alpinejs-webjars`) | Most complete in Seed4J: `vue-pinia`, `vue-router`, `vue-i18next`, `vue-jwt`, `vue-oauth2-keycloak`. `react-core` has no OAuth2 module: with OAuth2 authentication, don't choose React without telling the user |
 | E2E tests | `playwright-e2e` | `cypress-e2e` | Multi-browser, faster |
 | Component tests | `playwright-component-tests` | `cypress-component-tests` | One test tool with E2E. Trade-off: coverage merge (`cypress-merge-coverage`, `frontend-maven-plugin-merge-coverage`) exists for Cypress only |
+| Architecture tests | `arch-unit-ts`, with any client framework | | Frontend counterpart of `java-archunit` |
+| API contract | `openapi-contract` when the project has a backend and a frontend | | Both sides work from the same contract. Maven only |
 | Internationalization | Follows the framework: `vue-i18next`, `angular-i18n`, `react-i18next` | | |
 | Build integration | Follows the build: `frontend-maven-plugin` (+ `frontend-maven-plugin-cache`) | `node-gradle-plugin` | |
 
