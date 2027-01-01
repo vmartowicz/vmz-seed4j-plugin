@@ -61,6 +61,7 @@
 | Capability | Default | Alternatives | Why |
 | --- | --- | --- | --- |
 | Framework (`feature:client-core`) | `vue-core` | `angular-core`, `react-core`, `svelte-core`; server-side rendering `spring-boot-thymeleaf` (+ `thymeleaf-template`, `htmx-webjars` or `alpinejs-webjars`) | Most complete in Seed4J: `vue-pinia`, `vue-router`, `vue-i18next`, `vue-jwt`, `vue-oauth2-keycloak`. `react-core` has no OAuth2 module: with OAuth2 authentication, don't choose React without telling the user |
+| Style library | `tikui` | `angular-tailwind` with Angular; `thymeleaf-template-tailwindcss` with Thymeleaf | Pattern library with CSS variables and a dark theme, for any `client-core` module. A company library wins when there is one |
 | E2E tests | `playwright-e2e` | `cypress-e2e` | Multi-browser, faster |
 | Component tests | `playwright-component-tests` | `cypress-component-tests` | One test tool with E2E. Trade-off: coverage merge (`cypress-merge-coverage`, `frontend-maven-plugin-merge-coverage`) exists for Cypress only |
 | Architecture tests | `arch-unit-ts`, with Vue, React or Svelte | | Frontend counterpart of `java-archunit`. Not with Angular: its generated test fails on the missing `@` alias (Seed4J 2.4.0) |

@@ -1,0 +1,7 @@
+[
+  { "foreground": "color.text", "background": "color.background", "use": "text" },
+  { "foreground": "color.text", "background": "color.background-page", "use": "text" },
+  { "foreground": "color.text-on-primary", "background": "color.primary", "use": "text" },
+  { "foreground": "color.danger", "background": "color.background", "use": "text" },
+  { "foreground": "color.border-field", "background": "color.background", "use": "ui" }
+]
