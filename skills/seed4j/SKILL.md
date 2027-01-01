@@ -31,6 +31,7 @@ Read `.agents/skills/seed4j-cli/SKILL.md` and its references, then follow them e
 When the user asks for a new project to implement a business need, add to the requested module set, and say so in the
 plan:
 
+- `jmolecules`: states the DDD role of each domain type. It only adds annotations, the user can decline it;
 - `java-archunit`: hexagonal architecture is this plugin's default. The user can decline it;
 - `ai-context`, if `seed4j list` provides it.
 

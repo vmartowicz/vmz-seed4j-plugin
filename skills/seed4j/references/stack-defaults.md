@@ -23,6 +23,7 @@
 | Server (`feature:spring-server`, `feature:spring-mvc-server`) | `spring-boot-mvc-empty` + `spring-boot-tomcat` | `spring-boot-webflux-empty` + `spring-boot-webflux-netty` | `spring-boot-jwt` and `spring-boot-oauth2` require Spring MVC |
 | API documentation (`feature:springdoc`) | Follows the server: `springdoc-mvc-openapi` | `springdoc-webflux-openapi` | |
 | BDD tests (`feature:spring-boot-cucumber`) | Follows the server: `spring-boot-cucumber-mvc` | `spring-boot-cucumber-webflux` | |
+| Domain annotations | `jmolecules`, with `java-archunit` | | `java-archunit` accepts them in the domain; `jqassistant-jmolecules` reads them |
 | Code coverage (`feature:code-coverage-java`) | `jacoco-with-min-coverage-check` | `jacoco` | The `tdd-domain` skill targets 100 % coverage |
 | Parameters | `springConfigurationFormat=yaml`, `indentSize=2`, `endOfLine=lf`, `nodePackageManager=npm` | `properties`, `pnpm` | Seed4J defaults |
 

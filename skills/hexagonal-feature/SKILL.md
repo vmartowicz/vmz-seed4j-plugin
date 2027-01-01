@@ -14,6 +14,7 @@ Never generate a whole feature without the user's validation of the model, and n
 - `java-base` is applied: `<base>.shared.error.domain.Assert`, `<base>.UnitTest` and `<base>.BusinessContext` exist.
 - `java-archunit` is applied (`HexagonalArchTest` exists): it enforces the architecture. If it is missing, propose adding it to the `seed4j-cli` plan before writing any business code.
 - Note the adapters available (Spring MVC, springdoc, persistence, Cucumber…), the quality gates in the build file (Checkstyle, coverage check) and the existing business contexts, to avoid name collisions and reuse shared kernels.
+- `jmolecules` is applied: annotate the domain as described in the conventions.
 - Missing technical capability: apply a Seed4J module with the `seed4j-cli` skill (install it with `seed4j skill install`).
 
 ## 2. Understand the need
