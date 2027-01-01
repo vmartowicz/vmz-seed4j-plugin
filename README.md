@@ -33,6 +33,16 @@ npm install -g seed4j-cli   # requires Java 25+
 /plugin install seed4j@seed4j-plugin
 ```
 
+## Guardrails
+
+A `PreToolUse` hook asks for your confirmation, whatever the agent was told, before:
+
+- `seed4j apply` or `seed4j apply-set` without `--plan`;
+- an edit of `HexagonalArchTest`, `checkstyle.xml` or a coverage threshold.
+
+In a non-interactive run (`claude -p`), nobody can confirm: Claude Code denies these actions. The hook does not see a file
+changed by a shell command. It needs Node.js, already required by `seed4j-cli`.
+
 ## Local development
 
 ```bash
