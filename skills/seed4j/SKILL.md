@@ -46,6 +46,10 @@ precedence over the `seed4j-cli` skill's "a request to implement authorizes exec
   choice comes from (user request, user or project preference, plugin default);
 - the parameters you set yourself (package name, base name, port, ...).
 
+Check the working tree before applying, and handle a failed `apply-set` as described in
+[Plan file and recovery](references/plan-and-recovery.md). Never run a partially failed command again without the user's
+decision.
+
 Then continue with the business feature route.
 
 ### Business feature

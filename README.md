@@ -9,6 +9,7 @@ It relies on the [`seed4j-cli`](https://github.com/seed4j/seed4j-cli) npm packag
   enforces the architecture;
 - a `seed4j` skill routes each request: technical capabilities go to the skill installed by `seed4j skill install`,
   business features go to the plugin's `hexagonal-feature` skill;
+- `seed4j-doctor` diagnoses the setup without changing it: Java, CLI version and channel, skills, applied modules;
 - `hexagonal-feature` and `tdd-domain` carry the plugin's opinion on business code: hexagonal architecture enforced by
   `java-archunit` by default, modeled with the user, written test-first. The `ai-context` module stays neutral: it only
   generates an `AGENTS.md` pointing to the project facts.
