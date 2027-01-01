@@ -11,6 +11,11 @@
       "name": "seed4j",
       "source": "./",
       "description": "Seed4J for coding agents: session bootstrap and routing to the seed4j-cli skill and the ai-context module"
+    },
+    {
+      "name": "seed4j-front",
+      "source": "./plugins/seed4j-front",
+      "description": "Frontend features for Seed4J projects: hexagonal frontend, tested and consistent with the backend"
     }
   ]
 }
