@@ -55,6 +55,29 @@ Allowed dependencies (enforced by `HexagonalArchTest` when the `java-archunit` m
 
 Names in code are in English, ASCII only, even when the need is written in another language.
 
+## jMolecules
+
+When the `jmolecules` module is applied, annotate the domain while writing it. The annotations state the intent of each
+type; they make the model readable by tools such as jQAssistant.
+
+| Element | Annotation | Package |
+| --- | --- | --- |
+| Context, on `package-info.java`, next to `@<base>.BusinessContext` | `@BoundedContext` | `org.jmolecules.ddd.annotation` |
+| Aggregate | `@AggregateRoot` | `org.jmolecules.ddd.annotation` |
+| Aggregate's id field | `@Identity` | `org.jmolecules.ddd.annotation` |
+| Entity inside an aggregate | `@Entity` | `org.jmolecules.ddd.annotation` |
+| Value object, identity records included | `@ValueObject` | `org.jmolecules.ddd.annotation` |
+| Repository port | `@Repository` | `org.jmolecules.ddd.annotation` |
+| Domain service | `@Service` | `org.jmolecules.ddd.annotation` |
+| Domain event | `@DomainEvent` | `org.jmolecules.event.annotation` |
+
+- `@Repository`, `@Service` and `@Entity` have homonyms in Spring and JPA. Check the import: in `domain`, only the
+  jMolecules ones are allowed.
+- Creation inputs, exceptions and query results carry no annotation.
+- Don't use the annotations of `jmolecules-hexagonal-architecture`: the packages and `HexagonalArchTest` already carry this
+  information.
+- On an existing project, annotate the types you touch. Propose annotating the rest as a separate change.
+
 ## Domain
 
 **Value objects** are records validated in their compact constructor with `<base>.shared.error.domain.Assert`, exposing `get()` for single values. Use one for every business concept instead of `String` or `int`. The generated `Assert` has no pattern check: check formats explicitly and throw a domain exception.
