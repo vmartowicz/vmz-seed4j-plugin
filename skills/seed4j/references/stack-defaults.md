@@ -50,6 +50,7 @@
 | Capability | Default | Alternatives | Why |
 | --- | --- | --- | --- |
 | Messaging | `spring-boot-kafka` | `spring-boot-pulsar` | Larger ecosystem |
+| Documents for the team and the client | `jqassistant` | | Only when asked, see the `living-documentation` skill. Configures Asciidoctor and can document the analysed architecture. Maven only |
 | Container image | `jib` | `dockerfile-maven`, `dockerfile-gradle` | No Dockerfile to maintain, no Docker daemon needed to build |
 | CI | From the git remote host: `github-actions-<build>` or `gitlab-ci-<build>` | The other one | No remote: GitHub Actions |
 | Configuration and discovery | `consul` | `eureka-client`, `spring-cloud` (config client) | Configuration and discovery in one module |

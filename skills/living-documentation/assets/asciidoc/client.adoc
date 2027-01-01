@@ -1,0 +1,21 @@
+= {project-name}: client documentation
+:doctype: book
+:toc:
+:toclevels: 2
+:sectnums:
+:project-name: Project
+// This document lists what the client receives. Add a section here only on purpose.
+
+== Context
+
+include::_architecture/context.adoc[leveloffset=+1]
+
+== Business rules
+
+include::_generated/client-rules.adoc[leveloffset=+1]
+
+== Traceability
+
+Number of automated tests proving each rule in this version.
+
+include::_generated/client-matrix.adoc[]

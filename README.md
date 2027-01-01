@@ -12,6 +12,7 @@ It relies on the [`seed4j-cli`](https://github.com/seed4j/seed4j-cli) npm packag
 - `hexagonal-feature` and `tdd-domain` carry the plugin's opinion on business code: hexagonal architecture enforced by
   `java-archunit` by default, modeled with the user, written test-first. The `ai-context` module stays neutral: it only
   generates an `AGENTS.md` pointing to the project facts.
+- `living-documentation` writes AsciiDoc documents for the team and the client, and links each business rule to its tests.
 - `seed4j` also carries the plugin's opinion on the stack: when several modules provide the same capability (Flyway or
   Liquibase, JWT or OAuth2, Vue or Angular...), it picks the default documented in
   [`stack-defaults.md`](skills/seed4j/references/stack-defaults.md), unless the user's request or preferences say

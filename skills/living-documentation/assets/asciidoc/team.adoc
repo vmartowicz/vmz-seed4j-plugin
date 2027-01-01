@@ -1,0 +1,29 @@
+= {project-name}: team documentation
+:doctype: book
+:toc: left
+:toclevels: 3
+:sectnums:
+:source-highlighter: highlight.js
+:project-name: Project
+
+== Architecture
+
+include::_architecture/context.adoc[leveloffset=+1]
+
+include::_architecture/building-blocks.adoc[leveloffset=+1]
+
+== Business rules
+
+include::_generated/team-rules.adoc[leveloffset=+1]
+
+== Traceability
+
+include::_generated/team-matrix.adoc[]
+
+== Decisions
+
+include::_decisions/ADR-001.adoc[leveloffset=+1]
+
+== Operations
+
+include::_operations/runbook.adoc[leveloffset=+1]

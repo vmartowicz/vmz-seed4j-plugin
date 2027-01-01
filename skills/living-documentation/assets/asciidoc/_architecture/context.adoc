@@ -1,0 +1,3 @@
+== Context and goals
+
+// What the system does, for whom, and the systems it talks to. Readable by the client: no class or package name.

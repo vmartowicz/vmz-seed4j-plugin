@@ -65,5 +65,6 @@ Follow the `tdd-domain` skill and [`references/conventions.md`](references/conve
 Run the full build and fix until it passes, without disabling anything. Then report:
 
 - the files created, by layer;
-- the business rules table: rule → test(s);
+- the business rules table: rule → test(s). If the project has `src/docs/asciidoc/_rules/`, record the rules there with the
+  `living-documentation` skill;
 - the assumptions made, the open questions and what is intentionally left out (real SMS provider, persistence…).

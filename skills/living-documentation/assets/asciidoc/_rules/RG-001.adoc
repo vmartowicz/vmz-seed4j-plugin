@@ -1,0 +1,9 @@
+// status: to-confirm
+// audience: team
+== RG-001: Replace with the rule, in business words
+
+*Rule*:: What must always be true, without naming any class.
+
+*Example*:: A concrete case, with numbers or dates on each side of the limit.
+
+*Source*:: Who stated it and when, or where it was found in the legacy code.
