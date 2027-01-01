@@ -46,7 +46,10 @@ export const provideForOwners = (axios: AxiosHttp): void => {
 
 `arch-unit-ts` finds contexts through the imports of each `package-info.ts`. With Seed4J 2.4.0, the generated files import
 `@/app/BusinessContext` and `@/app/SharedKernel`, while `@` already points to `app`. The import is not resolved, no context
-is found, and the rules "per context" are silently skipped.
+is found, and the rules "per context" are silently skipped. Vue, React and Svelte are all affected.
+
+With `angular-core`, the generated test does not start: the project does not define the `@` alias. Tell the user instead of
+applying `arch-unit-ts` there.
 
 Run the test alone: `npx vitest run HexagonalArch`. It must list one line per context, such as
 `should src.main.webapp.app.home not depend on other bounded context domains`. If it does not, fix the imports:

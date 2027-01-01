@@ -12,7 +12,7 @@ Never invent a business rule to fill a gap in a screen: ask.
 ## 1. Check the project
 
 - A `client-core` module is applied (`vue-core` by default). If not, go back to the `seed4j` skill to plan it.
-- `arch-unit-ts` is applied (`HexagonalArchTest.spec.ts` exists): it enforces the layers. If it is missing, propose it before writing a new context.
+- `arch-unit-ts` is applied (`HexagonalArchTest.spec.ts` exists): it enforces the layers. If it is missing, propose it before writing a new context, except with Angular (see the conventions).
 - The architecture test really covers the contexts: see "Checking that arch-unit-ts works" in the conventions. Do it once per project.
 - Note the existing contexts, shared components, style library and test conventions, and reuse them.
 
