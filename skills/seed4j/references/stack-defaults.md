@@ -64,7 +64,7 @@
 | Style library | `tikui` | `angular-tailwind` with Angular; `thymeleaf-template-tailwindcss` with Thymeleaf | Pattern library with CSS variables and a dark theme, for any `client-core` module. A company library wins when there is one |
 | E2E tests | `playwright-e2e` | `cypress-e2e` | Multi-browser, faster |
 | Component tests | `playwright-component-tests` | `cypress-component-tests` | One test tool with E2E. Trade-off: coverage merge (`cypress-merge-coverage`, `frontend-maven-plugin-merge-coverage`) exists for Cypress only |
-| Architecture tests | `arch-unit-ts`, with any client framework | | Frontend counterpart of `java-archunit` |
+| Architecture tests | `arch-unit-ts`, with Vue, React or Svelte | | Frontend counterpart of `java-archunit`. Not with Angular: its generated test fails on the missing `@` alias (Seed4J 2.4.0) |
 | API contract | `openapi-contract` when the project has a backend and a frontend | | Both sides work from the same contract. Maven only |
 | Internationalization | Follows the framework: `vue-i18next`, `angular-i18n`, `react-i18next` | | |
 | Build integration | Follows the build: `frontend-maven-plugin` (+ `frontend-maven-plugin-cache`) | `node-gradle-plugin` | |
