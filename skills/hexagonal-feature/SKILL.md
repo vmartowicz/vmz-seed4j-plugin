@@ -5,7 +5,7 @@ description: Turn a business need described by the user into a validated domain 
 
 # Skill: implement a business feature
 
-Use this workflow when the user describes a business need ("I want to manage room bookings…", "members borrow books…") and wants it implemented. Seed4J gives the structure; the business code is yours. Read the project's `AGENTS.md` and [`references/conventions.md`](references/conventions.md) first. `<base>` is the project's base package: the `packageName` property in `.seed4j/modules/history.json`.
+Use this workflow when the user describes a business need ("I want to manage room bookings…", "members borrow books…") and wants it implemented. Seed4J gives the structure; the business code is yours. Read the project's `AGENTS.md` and [`references/conventions.md`](references/conventions.md) first. `<base>` is the project's base package: the `packageName` property of the latest file in `.seed4j/modules/` that records it (`history.json` in older projects).
 
 Never generate a whole feature without the user's validation of the model, and never declare success without running the build.
 

@@ -5,7 +5,7 @@ description: Write business code test-first, from the domain to the adapters, fo
 
 # Skill: test-first, domain first
 
-Use this loop to write the code of a validated model (see the `hexagonal-feature` skill). Conventions are in the `hexagonal-feature` skill's `references/conventions.md`. `<base>` is the project's base package: the `packageName` property in `.seed4j/modules/history.json`.
+Use this loop to write the code of a validated model (see the `hexagonal-feature` skill). Conventions are in the `hexagonal-feature` skill's `references/conventions.md`. `<base>` is the project's base package: the `packageName` property of the latest file in `.seed4j/modules/` that records it (`history.json` in older projects).
 
 ## The loop
 
