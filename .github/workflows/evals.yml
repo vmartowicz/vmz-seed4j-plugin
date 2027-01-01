@@ -1,0 +1,37 @@
+name: evals
+# Manual only: each run calls the model and is billed on the ANTHROPIC_API_KEY secret.
+on:
+  workflow_dispatch:
+    inputs:
+      max_cost_usd:
+        description: Cost ceiling in USD
+        default: '10'
+        required: true
+permissions:
+  contents: read
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install --global @anthropic-ai/claude-code
+      - name: Evaluate the plugin
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_COST_USD: ${{ inputs.max_cost_usd }}
+        run: |
+          claude plugin eval . \
+            --trust-plugin \
+            --json results.json \
+            --threshold 0.8 \
+            --no-publish \
+            --max-cost-usd "$MAX_COST_USD"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: results.json
