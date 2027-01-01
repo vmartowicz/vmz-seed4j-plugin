@@ -18,7 +18,8 @@ It relies on the [`seed4j-cli`](https://github.com/seed4j/seed4j-cli) npm packag
   otherwise. Before creating a project, it shows the resolved plan with these choices and waits for the user's
   validation.
 
-Claude Code does not discover skills under `.agents/skills/`; this plugin bridges them.
+Since `seed4j-cli` 1.1.0, `seed4j skill install --claude` installs the CLI skill where Claude Code discovers it. The plugin
+still reads a skill installed under `.agents/skills/`.
 
 ## Prerequisites
 
@@ -46,6 +47,6 @@ claude --plugin-dir /path/to/vmz-seed4j-plugin
 2. "Create a Maven, Spring Boot and PostgreSQL project": modules are planned through `seed4j-cli`, the plan is shown
    with its stack choices, and applied once the user validates it.
 3. "Create a library app where members borrow books": `java-archunit` and `ai-context` are added to the plan, then
-   `hexagonal-feature` is followed.
+   `hexagonal-feature` is followed. `ai-context` is only available on the CLI's experimental channel for now.
 4. "Add book loans with limits and fines" on an existing project: `ai-context` is proposed if missing, `java-archunit` too
    if there is no business code yet, then `hexagonal-feature` is followed.

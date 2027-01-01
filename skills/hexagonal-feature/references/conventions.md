@@ -1,7 +1,8 @@
 # Hexagonal conventions
 
 > Conventions of the `seed4j` plugin for business code in a Seed4J project that chose hexagonal architecture.
-> `<base>` is the project's base package: the `packageName` property in `.seed4j/modules/history.json`.
+> `<base>` is the project's base package: the `packageName` property of the latest file in `.seed4j/modules/` that
+> records it (`history.json` in older projects).
 
 Seed4J provides the structure (build, configuration, technical modules); you write the business contexts. Never
 hand-write what a Seed4J module provides: apply the module with the `seed4j-cli` skill.

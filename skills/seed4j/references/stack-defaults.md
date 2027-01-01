@@ -1,6 +1,6 @@
 # Stack defaults
 
-> This plugin's choice when several Seed4J modules provide the same capability. Checked against `seed4j-cli` 1.0.1
+> This plugin's choice when several Seed4J modules provide the same capability. Checked against `seed4j-cli` 1.1.0
 > (Seed4J 2.4.0, 183 modules).
 
 ## Rules
@@ -8,7 +8,7 @@
 - A default chooses **which module** provides a capability the user asked for or that a requested module needs. It
   never adds a capability nobody asked for: no cache, messaging, CI, container image... "by default".
 - Precedence: the user's explicit request, then a preference of the user (`~/.claude/CLAUDE.md`, memory) or of the
-  project (`AGENTS.md`, `.seed4j/modules/history.json`), then this file.
+  project (`AGENTS.md`, `.seed4j/modules/`), then this file.
 - `seed4j list` stays the authority. A default missing from the active catalog is no default: ask the user. A visible
   family missing from this file: ask the user, and suggest adding it here.
 - Every choice appears in the plan with its alternatives and its origin (see the `seed4j` skill).

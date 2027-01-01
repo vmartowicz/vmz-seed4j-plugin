@@ -1,6 +1,6 @@
 {
   "name": "seed4j",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Seed4J for coding agents: session bootstrap and routing to the seed4j-cli skill and the ai-context module",
   "author": { "name": "Vincent Martowicz" },
   "homepage": "https://github.com/vmartowicz/vmz-seed4j-plugin",
