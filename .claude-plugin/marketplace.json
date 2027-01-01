@@ -8,6 +8,11 @@
   },
   "plugins": [
     {
+      "name": "seed4j-migration",
+      "source": "./plugins/seed4j-migration",
+      "description": "Move applications to Spring Boot with Seed4J, slice by slice: legacy code and new projects through the same chain"
+    },
+    {
       "name": "seed4j",
       "source": "./",
       "description": "Seed4J for coding agents: session bootstrap and routing to the seed4j-cli skill and the ai-context module"
