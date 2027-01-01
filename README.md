@@ -20,6 +20,9 @@ It relies on the [`seed4j-cli`](https://github.com/seed4j/seed4j-cli) npm packag
 
 Claude Code does not discover skills under `.agents/skills/`; this plugin bridges them.
 
+The read-only `hexagonal-reviewer` agent reviews a change for what ArchUnit cannot see: misplaced business rules, technical
+names in the domain, missing boundary tests.
+
 ## Prerequisites
 
 ```bash
