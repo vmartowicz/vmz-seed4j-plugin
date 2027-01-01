@@ -62,7 +62,12 @@ Follow the `tdd-domain` skill and [`references/conventions.md`](references/conve
 
 ## 5. Verify and report
 
-Run the full build and fix until it passes, without disabling anything. Then report:
+Run the full build and fix until it passes, without disabling anything.
+
+For a new aggregate or a change of business rules, offer a review by the plugin's `hexagonal-reviewer` agent. Launch it
+only if the user agrees, and verify its findings before applying them.
+
+Then report:
 
 - the files created, by layer;
 - the business rules table: rule → test(s);
